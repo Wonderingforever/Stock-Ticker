@@ -1,565 +1,565 @@
 {
-  "updated_at": "2026-11-26T23:10:38.903110+00:00",
+  "updated_at": "2026-11-27T22:50:25.000686+00:00",
   "sections": {
     "leveraged": [
       {
         "ticker": "TQQQ",
-        "day": -1.9701,
-        "five_day": 9.9029,
-        "one_month": -33.8302,
-        "six_month": -44.5125,
-        "ytd": -13.6054,
-        "one_year": -14.5241
+        "day": 7.8843,
+        "five_day": 18.568,
+        "one_month": -31.2359,
+        "six_month": -39.9324,
+        "ytd": -6.7938,
+        "one_year": -7.785
       },
       {
         "ticker": "SOXL",
-        "day": -1.7791,
-        "five_day": 3.6917,
-        "one_month": -64.6188,
-        "six_month": -85.8094,
-        "ytd": -23.7664,
-        "one_year": -18.2419
+        "day": 14.2099,
+        "five_day": 18.4262,
+        "one_month": -63.8207,
+        "six_month": -83.2122,
+        "ytd": -12.9338,
+        "one_year": -6.6241
       },
       {
         "ticker": "NAIL",
-        "day": 8.4229,
-        "five_day": 24.309,
-        "one_month": 23.8964,
-        "six_month": 0.3862,
-        "ytd": -24.1646,
-        "one_year": -40.6609
+        "day": 1.2055,
+        "five_day": 25.8075,
+        "one_month": 23.3834,
+        "six_month": -2.8932,
+        "ytd": -23.2504,
+        "one_year": -39.9456
       },
       {
         "ticker": "FNGU",
-        "day": -2.4287,
-        "five_day": 12.8205,
-        "one_month": -37.2922,
-        "six_month": -40.5788,
-        "ytd": -26.8409,
-        "one_year": -36.8205
+        "day": 8.3333,
+        "five_day": 22.2222,
+        "one_month": -33.4441,
+        "six_month": -37.1034,
+        "ytd": -20.7443,
+        "one_year": -31.5556
       },
       {
         "ticker": "NVDL",
-        "day": -7.8751,
-        "five_day": 31.365,
-        "one_month": -58.0785,
-        "six_month": -61.7064,
-        "ytd": -53.7439,
-        "one_year": -51.3154
+        "day": 1.6949,
+        "five_day": 33.5915,
+        "one_month": -58.0802,
+        "six_month": -60.2229,
+        "ytd": -52.9599,
+        "one_year": -50.4903
       },
       {
         "ticker": "FAS",
-        "day": 1.732,
-        "five_day": 10.5205,
-        "one_month": 0.2242,
-        "six_month": 20.7829,
-        "ytd": -2.9625,
-        "one_year": 7.3538
+        "day": 3.3677,
+        "five_day": 14.2425,
+        "one_month": 4.4712,
+        "six_month": 28.1948,
+        "ytd": 0.3055,
+        "one_year": 10.9692
       },
       {
         "ticker": "YINN",
-        "day": -1.4721,
-        "five_day": 0.4287,
-        "one_month": -12.634,
-        "six_month": -38.5183,
-        "ytd": -54.6397,
-        "one_year": -57.5216
+        "day": 6.5101,
+        "five_day": 6.9668,
+        "one_month": -6.729,
+        "six_month": -32.2473,
+        "ytd": -51.6867,
+        "one_year": -54.7562
       },
       {
         "ticker": "YANG",
-        "day": 1.5281,
-        "five_day": -0.5643,
-        "one_month": 10.7983,
-        "six_month": 40.5905,
-        "ytd": 64.8586,
-        "one_year": 74.4922
+        "day": -6.4397,
+        "five_day": -6.9676,
+        "one_month": 3.5783,
+        "six_month": 27.1438,
+        "ytd": 54.2423,
+        "one_year": 63.2555
       },
       {
         "ticker": "WANT",
-        "day": -0.2353,
-        "five_day": 13.7185,
-        "one_month": 5.4997,
-        "six_month": -14.7432,
-        "ytd": -21.0888,
-        "one_year": -17.4843
+        "day": 5.9148,
+        "five_day": 20.446,
+        "one_month": 8.3637,
+        "six_month": -14.0383,
+        "ytd": -16.4205,
+        "one_year": -12.6027
       },
       {
         "ticker": "RETL",
-        "day": -0.3417,
-        "five_day": 11.0406,
-        "one_month": 4.0428,
-        "six_month": 12.7534,
-        "ytd": -4.1747,
-        "one_year": -1.7229
+        "day": 3.0857,
+        "five_day": 14.467,
+        "one_month": 7.5089,
+        "six_month": 12.0706,
+        "ytd": -1.2178,
+        "one_year": 1.3096
       },
       {
         "ticker": "TSLL",
-        "day": -2.5329,
-        "five_day": 19.2069,
-        "one_month": -10.5948,
-        "six_month": -38.1661,
-        "ytd": -48.5149,
-        "one_year": -44.1195
+        "day": 10.6029,
+        "five_day": 31.8463,
+        "one_month": -8.5125,
+        "six_month": -33.6679,
+        "ytd": -43.0559,
+        "one_year": -38.1945
       },
       {
         "ticker": "AMDL",
-        "day": -3.6339,
-        "five_day": -9.875,
-        "one_month": -51.2825,
-        "six_month": -57.9821,
-        "ytd": 80.7717,
-        "one_year": 77.1267
+        "day": 8.7869,
+        "five_day": -1.9558,
+        "one_month": -52.1814,
+        "six_month": -52.7284,
+        "ytd": 96.6559,
+        "one_year": 92.6906
       }
     ],
     "us-market": [
       {
         "ticker": "SPY",
-        "day": -0.2894,
-        "five_day": 3.8982,
-        "one_month": -6.359,
-        "six_month": -4.0314,
-        "ytd": 5.9212,
-        "one_year": 6.5843
+        "day": 1.6213,
+        "five_day": 5.5827,
+        "one_month": -5.3712,
+        "six_month": -2.4585,
+        "ytd": 7.6385,
+        "one_year": 8.3124
       },
       {
         "ticker": "QQQ",
-        "day": -0.6535,
-        "five_day": 4.1877,
-        "one_month": -10.9899,
-        "six_month": -13.0076,
-        "ytd": 3.5453,
-        "one_year": 3.6854
+        "day": 2.6911,
+        "five_day": 6.9915,
+        "one_month": -9.7414,
+        "six_month": -10.5649,
+        "ytd": 6.3318,
+        "one_year": 6.4758
       },
       {
         "ticker": "ITA",
-        "day": 0.9542,
-        "five_day": 3.9293,
-        "one_month": -0.4103,
-        "six_month": -9.9333,
-        "ytd": -3.6619,
-        "one_year": 1.5358
+        "day": 2.3121,
+        "five_day": 6.3322,
+        "one_month": 2.3567,
+        "six_month": -8.2467,
+        "ytd": -1.4345,
+        "one_year": 3.8834
       },
       {
         "ticker": "XLI",
-        "day": 0.8292,
-        "five_day": 4.208,
-        "one_month": -2.4018,
-        "six_month": -6.0299,
-        "ytd": 5.8859,
-        "one_year": 7.8618
+        "day": 1.6017,
+        "five_day": 5.8771,
+        "one_month": -1.4054,
+        "six_month": -4.5248,
+        "ytd": 7.5819,
+        "one_year": 9.5894
       },
       {
         "ticker": "VTI",
-        "day": -0.1809,
-        "five_day": 3.8762,
-        "one_month": -5.9613,
-        "six_month": -3.8841,
-        "ytd": 6.2494,
-        "one_year": 6.8152
+        "day": 1.7554,
+        "five_day": 5.6997,
+        "one_month": -4.9005,
+        "six_month": -2.1704,
+        "ytd": 8.1145,
+        "one_year": 8.6902
       },
       {
         "ticker": "VONG",
-        "day": -0.792,
-        "five_day": 5.051,
-        "one_month": -11.412,
-        "six_month": -14.5587,
-        "ytd": -9.1309,
-        "one_year": -9.2962
+        "day": 2.2861,
+        "five_day": 7.4526,
+        "one_month": -10.4306,
+        "six_month": -12.6797,
+        "ytd": -7.0535,
+        "one_year": -7.2226
       }
     ],
     "world-market": [
       {
         "ticker": "EWJ",
-        "day": 0.7041,
-        "five_day": 4.5787,
-        "one_month": -7.4565,
-        "six_month": -5.5715,
-        "ytd": 8.65,
-        "one_year": 9.3038
+        "day": 2.086,
+        "five_day": 6.7602,
+        "one_month": -6.4882,
+        "six_month": -2.9647,
+        "ytd": 10.9164,
+        "one_year": 11.5838
       },
       {
         "ticker": "MCHI",
-        "day": -0.3862,
-        "five_day": 0.8909,
-        "one_month": -5.4764,
-        "six_month": -16.6885,
-        "ytd": -22.1946,
-        "one_year": -23.5843
+        "day": 3.3491,
+        "five_day": 4.2699,
+        "one_month": -2.2311,
+        "six_month": -12.9048,
+        "ytd": -19.5888,
+        "one_year": -21.0251
       },
       {
         "ticker": "EWH",
-        "day": -0.8949,
-        "five_day": 0.5904,
-        "one_month": 0.9112,
-        "six_month": -3.5644,
-        "ytd": 5.9206,
-        "one_year": 4.8317
+        "day": 1.219,
+        "five_day": 1.8165,
+        "one_month": 1.3562,
+        "six_month": -1.3747,
+        "ytd": 7.2117,
+        "one_year": 6.1096
       },
       {
         "ticker": "EWU",
-        "day": 0.545,
-        "five_day": 3.0845,
-        "one_month": -3.1296,
-        "six_month": -1.3482,
-        "ytd": 6.368,
-        "one_year": 10.9192
+        "day": 1.5611,
+        "five_day": 4.6938,
+        "one_month": -0.7417,
+        "six_month": 0.5949,
+        "ytd": 8.0286,
+        "one_year": 12.6509
       },
       {
         "ticker": "EWG",
-        "day": 0.025,
-        "five_day": 2.3232,
-        "one_month": -2.8128,
-        "six_month": -6.551,
-        "ytd": -3.8025,
-        "one_year": 0.6995
+        "day": 1.0978,
+        "five_day": 3.4465,
+        "one_month": -2.4085,
+        "six_month": -5.3954,
+        "ytd": -2.7465,
+        "one_year": 1.805
       },
       {
         "ticker": "VGK",
-        "day": 0.2005,
-        "five_day": 2.8326,
-        "one_month": -1.8486,
-        "six_month": -3.5299,
-        "ytd": 3.7261,
-        "one_year": 8.0804
+        "day": 1.1301,
+        "five_day": 3.9947,
+        "one_month": -1.2983,
+        "six_month": -2.2649,
+        "ytd": 4.8983,
+        "one_year": 9.3018
       }
     ],
     "financials": [
       {
         "ticker": "TROW",
-        "day": 0.4462,
-        "five_day": 2.5349,
-        "one_month": 0.058,
-        "six_month": 2.1924,
-        "ytd": 5.1731,
-        "one_year": 6.7645
+        "day": 2.9165,
+        "five_day": 5.5253,
+        "one_month": 2.837,
+        "six_month": 4.4885,
+        "ytd": 8.2405,
+        "one_year": 9.8782
       },
       {
         "ticker": "BEN",
-        "day": 0.6289,
-        "five_day": 4.8689,
-        "one_month": 8.4221,
-        "six_month": 8.2523,
-        "ytd": 45.6033,
-        "one_year": 56.5798
+        "day": 1.7262,
+        "five_day": 6.6792,
+        "one_month": 9.446,
+        "six_month": 10.1209,
+        "ytd": 48.1167,
+        "one_year": 59.2827
       },
       {
         "ticker": "SCHW",
-        "day": -0.4898,
-        "five_day": 3.6491,
-        "one_month": 4.5104,
-        "six_month": 5.202,
-        "ytd": -5.2078,
-        "one_year": 3.1665
+        "day": 0.6528,
+        "five_day": 4.3256,
+        "one_month": 5.6992,
+        "six_month": 10.5765,
+        "ytd": -4.5891,
+        "one_year": 3.84
       },
       {
         "ticker": "TFC",
-        "day": 0.8635,
-        "five_day": 4.5405,
-        "one_month": -1.0541,
-        "six_month": 0.3985,
-        "ytd": 1.379,
-        "one_year": 7.8905
+        "day": 1.2738,
+        "five_day": 5.8721,
+        "one_month": 0.9699,
+        "six_month": 2.139,
+        "ytd": 2.6703,
+        "one_year": 9.2647
       },
       {
         "ticker": "JPM",
-        "day": -0.1135,
-        "five_day": 1.9998,
-        "one_month": -5.179,
-        "six_month": 4.2427,
-        "ytd": 0.1925,
-        "one_year": 4.9409
+        "day": 1.9638,
+        "five_day": 4.0028,
+        "one_month": -3.8208,
+        "six_month": 8.9393,
+        "ytd": 2.1601,
+        "one_year": 7.0017
       },
       {
         "ticker": "WT",
-        "day": -0.6619,
-        "five_day": 5.4595,
-        "one_month": -6.7382,
-        "six_month": 1.8347,
-        "ytd": 61.2863,
-        "one_year": 79.3875
+        "day": 1.8452,
+        "five_day": 7.4054,
+        "one_month": -6.1359,
+        "six_month": 5.7477,
+        "ytd": 64.2624,
+        "one_year": 82.6975
       },
       {
         "ticker": "IVZ",
-        "day": 1.1155,
-        "five_day": 5.9977,
-        "one_month": -0.7576,
-        "six_month": 2.9368,
-        "ytd": 10.2311,
-        "one_year": 18.0504
+        "day": 3.1673,
+        "five_day": 9.355,
+        "one_month": 2.7457,
+        "six_month": 6.5049,
+        "ytd": 13.7224,
+        "one_year": 21.7893
       },
       {
         "ticker": "MS",
-        "day": -0.7346,
-        "five_day": 1.1348,
-        "one_month": -8.1311,
-        "six_month": -15.9902,
-        "ytd": -3.482,
-        "one_year": 2.0296
+        "day": 1.9875,
+        "five_day": 3.1448,
+        "one_month": -8.0196,
+        "six_month": -14.2568,
+        "ytd": -1.5637,
+        "one_year": 4.0574
       },
       {
         "ticker": "ICE",
-        "day": 1.6696,
-        "five_day": 4.5941,
-        "one_month": 11.0965,
-        "six_month": 18.8687,
-        "ytd": 10.9177,
-        "one_year": 15.2845
+        "day": 0.3824,
+        "five_day": 4.9941,
+        "one_month": 14.8289,
+        "six_month": 20.0645,
+        "ytd": 11.3418,
+        "one_year": 15.7254
       },
       {
         "ticker": "NDAQ",
-        "day": 0.6108,
-        "five_day": 4.0323,
-        "one_month": 2.2441,
-        "six_month": 18.637,
-        "ytd": 11.3546,
-        "one_year": 20.5636
+        "day": 1.9333,
+        "five_day": 6.0435,
+        "one_month": 4.5803,
+        "six_month": 21.3982,
+        "ytd": 13.5074,
+        "one_year": 22.8945
       },
       {
         "ticker": "CME",
-        "day": 0.8052,
-        "five_day": 1.3591,
-        "one_month": 1.1946,
-        "six_month": 11.4275,
-        "ytd": 18.0436,
-        "one_year": 15.2987
+        "day": 0.4363,
+        "five_day": 1.8013,
+        "one_month": 6.6853,
+        "six_month": 13.293,
+        "ytd": 18.5586,
+        "one_year": 15.8017
       },
       {
         "ticker": "GS",
-        "day": -0.6191,
-        "five_day": 1.3077,
-        "one_month": -10.3271,
-        "six_month": -18.7044,
-        "ytd": -7.5363,
-        "one_year": 0.095
+        "day": 1.4781,
+        "five_day": 2.8051,
+        "one_month": -10.847,
+        "six_month": -17.6642,
+        "ytd": -6.1696,
+        "one_year": 1.5745
       },
       {
         "ticker": "APAM",
-        "day": 0.2633,
-        "five_day": 2.9129,
-        "one_month": 5.1982,
-        "six_month": -5.7442,
-        "ytd": -7.0412,
-        "one_year": -9.4419
+        "day": 1.7508,
+        "five_day": 4.7147,
+        "one_month": 7.4914,
+        "six_month": -4.2454,
+        "ytd": -5.4137,
+        "one_year": -7.8564
       },
       {
         "ticker": "CNS",
-        "day": -0.5147,
-        "five_day": 5.8189,
-        "one_month": -4.0274,
-        "six_month": -3.887,
-        "ytd": 11.8034,
-        "one_year": 10.0677
+        "day": 0.2809,
+        "five_day": 6.1161,
+        "one_month": -3.2821,
+        "six_month": -2.6244,
+        "ytd": 12.1174,
+        "one_year": 10.3768
       },
       {
         "ticker": "SPGI",
-        "day": 1.2237,
-        "five_day": 5.0399,
-        "one_month": 2.4573,
-        "six_month": 18.8607,
-        "ytd": -5.9652,
-        "one_year": -0.8462
+        "day": 0.1085,
+        "five_day": 5.1539,
+        "one_month": 2.9615,
+        "six_month": 18.0396,
+        "ytd": -5.8632,
+        "one_year": -0.7386
       },
       {
         "ticker": "FHI",
-        "day": 0.8894,
-        "five_day": 3.906,
-        "one_month": 6.2337,
-        "six_month": 8.8062,
-        "ytd": 18.4434,
-        "one_year": 22.5626
+        "day": 1.5635,
+        "five_day": 5.5306,
+        "one_month": 9.0827,
+        "six_month": 8.6231,
+        "ytd": 20.2954,
+        "one_year": 24.4789
       },
       {
         "ticker": "C",
-        "day": -0.4567,
-        "five_day": 2.4498,
-        "one_month": -5.8554,
-        "six_month": -9.7179,
-        "ytd": -0.8711,
-        "one_year": 12.8522
+        "day": 1.9942,
+        "five_day": 4.4929,
+        "one_month": -5.2694,
+        "six_month": -6.838,
+        "ytd": 1.1057,
+        "one_year": 15.1027
       },
       {
         "ticker": "CG",
-        "day": 3.2461,
-        "five_day": 9.5556,
-        "one_month": 2.6843,
-        "six_month": -12.213,
-        "ytd": -31.2635,
-        "one_year": -24.0557
+        "day": 3.1947,
+        "five_day": 13.0556,
+        "one_month": 6.5699,
+        "six_month": -9.4282,
+        "ytd": -29.0675,
+        "one_year": -21.6295
       },
       {
         "ticker": "WU",
-        "day": 2.09,
-        "five_day": 7.2635,
-        "one_month": 2.2544,
-        "six_month": -17.7141,
-        "ytd": -25.2317,
-        "one_year": -17.6885
+        "day": 1.4173,
+        "five_day": 8.7838,
+        "one_month": 7.5125,
+        "six_month": -15.7311,
+        "ytd": -24.172,
+        "one_year": -16.5219
       },
       {
         "ticker": "MSCI",
-        "day": -0.1451,
-        "five_day": 3.6889,
-        "one_month": 2.8054,
-        "six_month": 8.2833,
-        "ytd": 11.9152,
-        "one_year": 14.1009
+        "day": 0.6967,
+        "five_day": 4.4113,
+        "one_month": 6.2604,
+        "six_month": 6.3365,
+        "ytd": 12.6949,
+        "one_year": 14.8957
       }
     ],
     "stocks": [
       {
         "ticker": "AMZN",
-        "day": -3.1155,
-        "five_day": -0.9683,
-        "one_month": -1.8708,
-        "six_month": -7.8631,
-        "ytd": 5.8964,
-        "one_year": 6.6635
+        "day": 3.9643,
+        "five_day": 2.9576,
+        "one_month": 0.403,
+        "six_month": -6.522,
+        "ytd": 10.0944,
+        "one_year": 10.892
       },
       {
         "ticker": "MU",
-        "day": -4.5317,
-        "five_day": 1.1337,
-        "one_month": -33.468,
-        "six_month": -32.8663,
-        "ytd": 110.8159,
-        "one_year": 161.4144
+        "day": 7.6008,
+        "five_day": 8.8207,
+        "one_month": -30.3426,
+        "six_month": -30.2947,
+        "ytd": 126.8397,
+        "one_year": 181.2841
       },
       {
         "ticker": "SPCX",
-        "day": 1.2956,
-        "five_day": -0.2739,
-        "one_month": -13.2471,
+        "day": 4.8258,
+        "five_day": 4.5387,
+        "one_month": -10.0888,
         "six_month": null,
         "ytd": null,
         "one_year": null
       },
       {
         "ticker": "NVDA",
-        "day": -3.913,
-        "five_day": 18.9357,
-        "one_month": -30.8796,
-        "six_month": -30.3541,
-        "ytd": -19.7591,
-        "one_year": -16.9767
+        "day": 0.7971,
+        "five_day": 19.8837,
+        "one_month": -30.9489,
+        "six_month": -29.0527,
+        "ytd": -19.1195,
+        "one_year": -16.315
       },
       {
         "ticker": "PSA",
-        "day": 1.8257,
-        "five_day": 3.8596,
-        "one_month": 10.102,
-        "six_month": 13.1867,
-        "ytd": 34.1532,
-        "one_year": 28.3569
+        "day": 0.0651,
+        "five_day": 3.9272,
+        "one_month": 8.2344,
+        "six_month": 12.4039,
+        "ytd": 34.2405,
+        "one_year": 28.4405
       },
       {
         "ticker": "TSLA",
-        "day": -1.1802,
-        "five_day": 9.9242,
-        "one_month": -2.9314,
-        "six_month": -12.3273,
-        "ytd": -15.4718,
-        "one_year": -10.8866
+        "day": 5.2244,
+        "five_day": 15.6671,
+        "one_month": -1.8309,
+        "six_month": -9.1652,
+        "ytd": -11.0558,
+        "one_year": -6.231
       },
       {
         "ticker": "PYPL",
-        "day": 2.9197,
-        "five_day": 8.4819,
-        "one_month": 5.1282,
-        "six_month": 31.6662,
-        "ytd": -0.103,
-        "one_year": -5.677
+        "day": 2.3006,
+        "five_day": 10.9777,
+        "one_month": 5.4377,
+        "six_month": 35.9265,
+        "ytd": 2.1953,
+        "one_year": -3.507
       },
       {
         "ticker": "COIN",
-        "day": 1.3435,
-        "five_day": 1.7162,
-        "one_month": -35.0125,
-        "six_month": -42.381,
-        "ytd": -54.1346,
-        "one_year": -60.8559
+        "day": 3.2009,
+        "five_day": 4.9721,
+        "one_month": -33.5527,
+        "six_month": -38.4049,
+        "ytd": -52.6665,
+        "one_year": -59.603
       },
       {
         "ticker": "BRK.B",
-        "day": 0.3656,
-        "five_day": 1.6351,
-        "one_month": 5.6074,
-        "six_month": 19.7883,
-        "ytd": 15.2532,
-        "one_year": 13.3189
+        "day": 0.2537,
+        "five_day": 1.893,
+        "one_month": 6.9615,
+        "six_month": 21.0181,
+        "ytd": 15.5456,
+        "one_year": 13.6064
       },
       {
         "ticker": "META",
-        "day": 3.4027,
-        "five_day": 8.7458,
-        "one_month": -3.278,
-        "six_month": -0.2291,
-        "ytd": -7.3672,
-        "one_year": -3.4171
+        "day": 3.1268,
+        "five_day": 12.1461,
+        "one_month": 1.4141,
+        "six_month": -0.8217,
+        "ytd": -4.4707,
+        "one_year": -0.3972
       },
       {
         "ticker": "AVGO",
-        "day": -0.0731,
-        "five_day": -1.1662,
-        "one_month": -8.6004,
-        "six_month": -28.465,
-        "ytd": -12.5923,
-        "one_year": -23.7626
+        "day": 3.8157,
+        "five_day": 2.605,
+        "one_month": -8.7606,
+        "six_month": -25.709,
+        "ytd": -9.257,
+        "one_year": -20.8536
       },
       {
         "ticker": "MSFT",
-        "day": -1.2497,
-        "five_day": 1.1166,
-        "one_month": -7.8339,
-        "six_month": 18.2127,
-        "ytd": 2.1444,
-        "one_year": 1.7488
+        "day": 0.596,
+        "five_day": 1.7192,
+        "one_month": -7.063,
+        "six_month": 19.8855,
+        "ytd": 2.7531,
+        "one_year": 2.3553
       },
       {
         "ticker": "GOOGL",
-        "day": -2.1322,
-        "five_day": 2.9439,
-        "one_month": -13.7942,
-        "six_month": -29.6856,
-        "ytd": -12.5779,
-        "one_year": -14.4209
+        "day": 0.6811,
+        "five_day": 3.6451,
+        "one_month": -14.2305,
+        "six_month": -29.1976,
+        "ytd": -11.9825,
+        "one_year": -13.8381
       },
       {
         "ticker": "AAPL",
-        "day": 0.4265,
-        "five_day": 3.8008,
-        "one_month": 3.4719,
-        "six_month": 15.5117,
-        "ytd": 31.2509,
-        "one_year": 28.5602
+        "day": 0.8324,
+        "five_day": 4.6649,
+        "one_month": 3.3744,
+        "six_month": 15.529,
+        "ytd": 32.3436,
+        "one_year": 29.6304
       }
     ],
     "precious": [
       {
         "ticker": "Silver",
-        "day": 0.7058,
-        "five_day": 0.3516,
-        "one_month": -23.7567,
-        "six_month": -46.7871,
-        "ytd": -42.4092,
-        "one_year": -23.3471
+        "day": 6.1995,
+        "five_day": 6.5729,
+        "one_month": -19.8535,
+        "six_month": -41.6296,
+        "ytd": -38.8389,
+        "one_year": -18.595
       },
       {
         "ticker": "Gold",
-        "day": 0.6145,
-        "five_day": 1.4185,
-        "one_month": -10.9755,
-        "six_month": -20.9058,
-        "ytd": -17.3753,
-        "one_year": -14.5307
+        "day": 2.1225,
+        "five_day": 3.5711,
+        "one_month": -10.1751,
+        "six_month": -18.1375,
+        "ytd": -15.6216,
+        "one_year": -12.7166
       },
       {
         "ticker": "CPER",
-        "day": 0.0308,
-        "five_day": -1.2454,
-        "one_month": -17.4664,
-        "six_month": -16.7051,
-        "ytd": -7.008,
-        "one_year": 2.1043
+        "day": 2.307,
+        "five_day": 1.0328,
+        "one_month": -16.9538,
+        "six_month": -13.5655,
+        "ytd": -4.8627,
+        "one_year": 4.4598
       }
     ]
   }
