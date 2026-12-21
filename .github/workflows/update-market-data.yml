@@ -3,9 +3,8 @@ name: Update market dashboard
 on:
   workflow_dispatch:
   schedule:
-       - cron: '31 8-16 * * 1-5'
-         timezone: 'America/Chicago'
-
+    - cron: '7,22,37,52 8-16 * * 1-5'
+      timezone: 'America/Chicago'
 
 permissions:
   contents: write
